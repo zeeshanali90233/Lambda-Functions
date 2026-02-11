@@ -1,0 +1,27 @@
+
+1) Make Python Environment
+python -m venv venv 
+
+2) activate Python Environment 
+.\venv\Scripts\activate
+
+3) Write the Code using Any Package you Need
+
+4) Install Any Package using Below Code
+pip install <PACKAGENAME> 
+
+This will install Package in Folder 
+
+5) When All Done make requirements.txt FILE
+
+pip freeze > requirements.txt
+
+6) Install Packages in package Folder
+
+pip install -r requirements.txt -t package/
+
+7) Copy lambda_function.py to this package/ folder also
+
+IMPORTANT
+3) SELECT ALL FILE FOLDER in Package, then right Click and Make Zip, 
+DONOT MAKE ZIP OF OUTR FOLDER, 
